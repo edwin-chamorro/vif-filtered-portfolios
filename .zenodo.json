@@ -1,0 +1,27 @@
+{
+  "title": "vif-filtered-portfolios: MATLAB code for \"Redundancy-filtered inverse-risk portfolios: a VIF-based approach with regularized dispersion matrices\"",
+  "description": "MATLAB code and data that reproduce all tables and figures of the article \"Redundancy-filtered inverse-risk portfolios: a VIF-based approach with regularized dispersion matrices\" (E. Chamorro and H. Laniado, submitted to Quantitative Finance). Data: Kenneth R. French Data Library, downloaded on 24 September 2026.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Chamorro, Edwin",
+      "affiliation": "Universidad del Cauca",
+      "orcid": "0000-0003-3412-6229"
+    },
+    {
+      "name": "Laniado, Henry",
+      "affiliation": "Universidad del Cauca",
+      "orcid": "0000-0002-8389-5385"
+    }
+  ],
+  "license": "mit",
+  "access_right": "open",
+  "keywords": [
+    "portfolio selection",
+    "variance inflation factor",
+    "covariance shrinkage",
+    "random matrix theory",
+    "transaction costs",
+    "MATLAB"
+  ]
+}
