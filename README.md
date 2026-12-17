@@ -80,5 +80,4 @@ regenerar_figuras_articulo.m     article figures from saved results
 MIT License (see `LICENSE`).
 
 ## Citation
-
-If you use this code, please cite the article above. Code DOI: [to be added after the Zenodo release].
+If you use this code, please cite the article above. Code DOI: https://doi.org/10.5281/zenodo.25333319
